@@ -1,4 +1,4 @@
-Welcome to the EEF Marketing Work wiki!
+Welcome to the EEF Marketing Working Group wiki!
 
 
 ## Resources
