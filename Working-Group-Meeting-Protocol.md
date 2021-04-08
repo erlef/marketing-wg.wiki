@@ -15,7 +15,7 @@ In order to streamline meetings, avoid random conversation, and document what th
 
 Specifically, prior to a meeting participants should open up an issue on this repository using the prescribed `Agenda Item` template. Click [here](https://github.com/erlef/marketing-wg/issues/new?assignees=&labels=Agenda+Item&template=agenda-item.md&title=) to see an example. 
 
-**Note : ** It is not mandatory for an agenda item to always precede an action item. Some times an action item can fall out of async discussion where there is enough consensus in said discussion to warrant the direct creation of an action item.  
+**Note:** It is not mandatory for an agenda item to always precede an action item. Some times an action item can fall out of async discussion where there is enough consensus in said discussion to warrant the direct creation of an action item.  
 
 ### Background
 Participants should give a synopsis of the item and/or a rationale for bringing it to the group's attention. We all have ideas, but we don't have an infinite amount of time. Thus please take your time when providing a background. 
@@ -28,7 +28,7 @@ The objective(s) section should consist of a task list or simple list that defin
 
 When an agenda item has been discussed, consensus has been reached on the issue, and action items have been defined, then the participant is to create an action item issue with references to the original agenda item and link to the meeting minutes in which the item was discussed.
 
-**Note : ** It is not mandatory for an agenda item to always precede an action item. Some times an action item can fall out of async discussion where there is enough consensus in said discussion to warrant the direct creation of an action item.  
+**Note:** It is not mandatory for an agenda item to always precede an action item. Some times an action item can fall out of async discussion where there is enough consensus in said discussion to warrant the direct creation of an action item.  
 
 Click [here](https://github.com/erlef/marketing-wg/issues/new?assignees=&labels=Action+Item&template=action-item.md&title=) to see what an action item issue looks like.
 
