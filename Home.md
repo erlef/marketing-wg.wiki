@@ -5,6 +5,7 @@ Welcome to the EEF Marketing Working Group wiki!
 - [Community Sources](Community-Sources)
 
 ### Templates
+- [Meeting Minutes Template](Meeting-Minutes-Template)
 - [Dev Bio Template](Questions-for-Developer-Bios)
 - [Boiler plate template](getting-to-know-us-series-text)
 
