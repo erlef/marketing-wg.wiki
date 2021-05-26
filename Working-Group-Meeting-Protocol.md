@@ -4,10 +4,9 @@ Each participant who brings an agenda item to the table is generally responsible
 
 It should be noted that at the end of a meeting if there is remaining time, misc items may still be discussed, but in general this should be avoided.
 
-
 ## Minutes
 
-The chair or co-chair of the group is generally responsible for keeping a minutes document for each working group meeting. Sometimes a chair or co-chair will not be available to perform this function and in this case it is expected a contributor within the group will step up to be responsible for this task. To get an idea of what minutes record and how they are generally formatted see our [minutes directory](https://github.com/erlef/marketing-wg/tree/master/minutes)
+Minutes are to be kept for each meeting to the best of the group's abilities. It's not important that every single word is captured, the gist of discussions is satisfactory. Before the start of each meeting a chair or co-chair will state they are keeping minutes or may ask someone within the group to keep minutes. Minutes are to follow the general format provided in our [minutes template](https://github.com/erlef/marketing-wg/wiki/Meeting-Minutes-Template). Minutes are to be checked into our git repository in the [minutes directory](https://github.com/erlef/marketing-wg/tree/master/minutes) at some point shortly after a meeting.
 
 ## Agenda items
 
@@ -15,7 +14,7 @@ In order to streamline meetings, avoid random conversation, and document what th
 
 Specifically, prior to a meeting participants should open up an issue on this repository using the prescribed `Agenda Item` template. Click [here](https://github.com/erlef/marketing-wg/issues/new?assignees=&labels=Agenda+Item&template=agenda-item.md&title=) to see an example. 
 
-**Note:** It is not mandatory for an agenda item to always precede an action item. Some times an action item can fall out of async discussion where there is enough consensus in said discussion to warrant the direct creation of an action item.  
+**Note:** It is not mandatory for an agenda item to always precede an action item. Some times an action item can fall out of a discussion where there is enough consensus in said discussion to warrant the direct creation of an action item.  
 
 ### Background
 Participants should give a synopsis of the item and/or a rationale for bringing it to the group's attention. We all have ideas, but we don't have an infinite amount of time. Thus please take your time when providing a background. 
